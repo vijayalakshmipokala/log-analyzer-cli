@@ -1,0 +1,7 @@
+INFO 2026-02-14 User logged in
+WARNING 2026-02-14 Disk usage high
+ERROR 2026-02-14 Database connection failed
+INFO 2026-02-14 File uploaded
+ERROR 2026-02-14 Timeout while accessing service
+WARNING 2026-02-14 Memory usage high
+ERROR 2026-02-14 Database connection failed

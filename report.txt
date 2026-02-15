@@ -1,0 +1,8 @@
+--- Log Analysis Report ---
+INFO: 2
+WARNING: 2
+ERROR: 3
+
+Most Frequent Errors:
+2x - ERROR 2026-02-14 Database connection failed
+1x - ERROR 2026-02-14 Timeout while accessing service
